@@ -123,17 +123,16 @@ Most skills are installed outside this repo and read their per-repo configuratio
 Runs the course sessions. It lives in `.agents/skills/teach/`. The tools and subagents it calls are
 the pi extensions and agents under `.pi/`.
 
-### Review loop
-
-Reviews a branch in parallel lanes, fixes the findings its judges pass, commits each round,
-then pushes and opens a pull request. AFK work always ends with it, in place of the `/code-review`
-step that `implement` names. It lives in `.agents/skills/review-loop/`, and its subagents are the
-agents under `.pi/`.
-
 ### Delegate
 
 Starts a separate pi session in a new worktree and zellij tab for a task that needs its own
 worktree and my input. It lives in `.agents/skills/delegate/`.
+
+### Review loop
+
+Reviews a branch in parallel lanes, fixes the findings its judges pass, commits each round,
+then pushes and opens a pull request. AFK work always ends with it, in place of the `/code-review`
+step that `implement` names. See `docs/agents/review-loop/council.md`.
 
 ### Review page
 
