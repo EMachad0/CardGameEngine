@@ -18,7 +18,7 @@ What the `review-loop` skill reviews this repo with. The lane briefs are in `lan
 | Tests | `lanes/tests.md` | reviewer | a test, a test helper or a bench |
 | Text | `lanes/text.md` | reviewer | a comment, docstring, assertion message, TOML comment or Markdown file |
 
-A reviewer may also run `cargo tree`.
+A reviewer may also run `cargo tree`. The Text lane runs on Opus 5.5 at low thinking.
 
 ## Spec
 
