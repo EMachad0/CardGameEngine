@@ -25,7 +25,8 @@ says when to read each one.
 ### Skills (`.agents/skills/` and `~/.agents/skills/`)
 
 Workflows invoked as `/skill-name` or matched by their description. `.agents/skills/` holds the
-ones this repo owns, `~/.agents/skills/` the ones every repo shares.
+ones this repo owns, `~/.agents/skills/` the ones every repo shares. A shared skill reads what is
+specific to this repo from `docs/agents/`.
 
 ### Glossary (`docs/CONTEXT.md`)
 
